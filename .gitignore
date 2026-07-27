@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+
+# Catalog / previews / user develop presets — per-photographer, never shared
+.nikonb/
+
+# Agent + editor scaffolding
+.claude/
+.cursorrules
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

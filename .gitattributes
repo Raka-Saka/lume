@@ -1,0 +1,15 @@
+# Normalise line endings: LF in the repository, native in the working tree.
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.cr2 binary
+*.cr3 binary
+*.nef binary
+*.nrw binary
+*.cube binary
